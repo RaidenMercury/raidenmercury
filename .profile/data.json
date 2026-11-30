@@ -1,5 +1,5 @@
 {
- "key": "ca7276fe",
+ "key": "4be6cb14",
  "stars": 0,
  "contributions": 12,
  "repos": 3,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
