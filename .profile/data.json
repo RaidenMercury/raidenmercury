@@ -1,5 +1,5 @@
 {
- "key": "a0037917",
+ "key": "f0ee9342",
  "stars": 0,
  "contributions": 12,
  "repos": 3,
@@ -19,15 +19,11 @@
   ],
   [
    "Go",
-   76393
+   105266
   ],
   [
    "HTML",
-   67082
-  ],
-  [
-   "Python",
-   38133
+   75968
   ],
   [
    "CSS",
@@ -123,9 +119,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
